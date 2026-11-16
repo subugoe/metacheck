@@ -2,6 +2,12 @@
 title: "App"
 ---
 
-```{r echo=FALSE}
-shinycaas::include_app2("https://subugoe.shinyapps.io/metacheck/")
-```
+**The metacheck web application was retired in November 2026.**
+
+The hosted app has been shut down and no longer accepts DOIs or sends compliance reports by email.
+The project is no longer maintained.
+The source code of the R package remains available at <https://github.com/subugoe/metacheck>.
+
+*Die metacheck-Web-Anwendung wurde im November 2026 eingestellt.*
+
+Contact: Najko Jahn, <najko.jahn@sub.uni-goettingen.de>

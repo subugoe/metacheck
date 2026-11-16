@@ -1,12 +1,5 @@
-on:
-  push:
-    branches:
-      - main
-      - master
-  pull_request:
-    branches:
-      - main
-      - master
+# Service retired in November 2026: automatic runs are disabled.
+on: workflow_dispatch
 
 name: lint
 

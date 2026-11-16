@@ -1,8 +1,15 @@
+> **This service was retired in November 2026.**
+>
+> The hosted Open Access Metadata Compliance Checker (`subugoe.shinyapps.io/metacheck`) has been shut down and no longer sends reports by email.
+> The project is no longer maintained and this repository is archived.
+> The source code of the **metacheck** R package stays available here under its open source licence, but it is not tested against current versions of R and its dependencies.
+>
+> *Dieser Dienst wurde im November 2026 eingestellt. Die Web-Anwendung ist abgeschaltet, das Projekt wird nicht mehr gepflegt.*
+>
+> Contact: Najko Jahn, <najko.jahn@sub.uni-goettingen.de>
+
 <!-- badges: start -->
-[![Main](https://github.com/subugoe/metacheck/workflows/.github/workflows/main.yaml/badge.svg)](https://github.com/subugoe/metacheck/actions)
-[![Codecov test coverage](https://codecov.io/gh/subugoe/metacheck/branch/master/graph/badge.svg)](https://codecov.io/gh/subugoe/metacheck?branch=master)
-[![CRAN status](https://www.r-pkg.org/badges/version/metacheck)](https://CRAN.R-project.org/package=metacheck)
-[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://www.tidyverse.org/lifecycle/#experimental)
+[![Lifecycle: deprecated](https://img.shields.io/badge/lifecycle-deprecated-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#deprecated)
 <!-- badges: end -->
 
 <div class="jumbotron">
@@ -11,9 +18,6 @@
     Automatically check metadata compliance for funded open access articles.
   </p>
   <p>
-    <a class="btn btn-danger btn-lg" href="articles/app.html" role="button">
-      Check your own DOIs
-    </a>
     <a class="btn btn-primary btn-lg" href="articles/report.html" role="button">
       Look at an example
     </a>

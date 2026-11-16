@@ -1,4 +1,6 @@
-on: push
+# Service retired in November 2026: automatic runs and deployment are disabled.
+# This workflow no longer runs on push; it can only be started manually.
+on: workflow_dispatch
 
 jobs:
   CICD:

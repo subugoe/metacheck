@@ -1,0 +1,45 @@
+/* Announcement of the Open Metadata Checker, the successor of the metacheck web app */
+
+#successor-notice .btn {
+  margin-top: 10px;
+}
+
+#successor-dialog {
+  width: min(560px, calc(100vw - 30px));
+  padding: 35px 30px 30px;
+  border: 0;
+  border-top: 8px solid #21376d;
+  border-radius: 6px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  color: #333;
+  text-align: center;
+}
+
+#successor-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+#successor-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+#successor-dialog h1 {
+  margin: 0 0 15px;
+  font-size: 28px;
+  line-height: 1.25;
+}
+
+#successor-dialog p {
+  font-size: 16px;
+}
+
+#successor-dialog .btn-primary {
+  margin: 15px 0 10px;
+  white-space: normal;
+}
+
+#successor-dialog form {
+  margin: 0;
+}
